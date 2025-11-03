@@ -1,0 +1,32 @@
+div {
+    right: 30px;
+    border: 3px solid orange;
+}
+div.absolute {
+    position: .absolute;
+    left: 50px;
+    border: 3px skyblue;
+}
+div.relative {
+    position: relitive;
+    left: 100;
+    border: 3px solid red;
+}
+div.fixed {
+    position: fixed;
+    top: 0;
+    right: 20px;
+    width: 300px;
+    border: 3px solid blue;
+}
+div.sticky {
+    position: sticky;
+    top: 1px;
+    left: 20px;
+    width:100px;
+    border: 3px solid red;
+}
+h2
+{
+opacity: 0.5;
+}
